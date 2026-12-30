@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>隐私说明与账号管理 · Alpine Ski Atlas</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #153447;
+        background: #f4f8fa;
+        font:
+          16px/1.85 system-ui,
+          sans-serif;
+      }
+      header {
+        background: #071d2b;
+        padding: 20px 24px;
+      }
+      header a {
+        color: white;
+        font-weight: 650;
+        text-decoration: none;
+      }
+      main,
+      header div {
+        max-width: 720px;
+        margin: auto;
+      }
+      main {
+        padding: 42px 24px 80px;
+      }
+      h1,
+      h2 {
+        line-height: 1.35;
+        letter-spacing: -0.02em;
+      }
+      h1 {
+        font-size: clamp(28px, 5vw, 36px);
+        margin: 14px 0;
+      }
+      h2 {
+        font-size: 21px;
+        margin: 32px 0 8px;
+      }
+      p {
+        margin: 8px 0;
+      }
+      a {
+        color: #00656c;
+        text-underline-offset: 4px;
+      }
+      small {
+        color: #486075;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div><a href="./">← Alpine Ski Atlas · 雪场图鉴</a></div>
+    </header>
+    <main>
+      <small>更新于 2026 年 12 月 30 日</small>
+      <h1>隐私说明与账号管理</h1>
+      <p>
+        你可以直接浏览雪场、收藏、评分和发布经验。登录后，可以在不同设备上管理同一份收藏和投稿。
+      </p>
+      <h2>使用 Google 登录</h2>
+      <p>
+        打开登录面板时，页面会加载 Google 登录组件。选择登录后，Google
+        会向图鉴提供用于验证身份的凭证，其中可能包括邮箱、姓名和头像。图鉴通过
+        Supabase 在服务端核验凭证，用 Google
+        账号的唯一标识关联你的图鉴账号。不会把该凭证、Google
+        姓名、邮箱或头像写入图鉴的 Google 账号记录，也不会自动用真名发布内容。
+      </p>
+      <p>
+        Google 登录仅用于识别账号，无需读取 Gmail、通讯录或云盘。图鉴不出售
+        Google 用户数据，也不将其用于广告。你可查阅
+        <a href="https://policies.google.com/privacy" rel="noreferrer"
+          >Google 隐私政策</a
+        >和<a
+          href="https://developers.google.com/terms/api-services-user-data-policy"
+          rel="noreferrer"
+          >Google API 用户数据政策</a
+        >。
+      </p>
+      <h2>收藏与公开内容</h2>
+      <p>
+        游客收藏、访客凭证和昵称保存在当前浏览器。确认复制时，本机收藏会合并到私人云端列表，原有游客收藏会保留。登录后的新增收藏仅在账号下可见，取消收藏会移除对应云端记录。确认绑定游客评价和经验后，其管理权转到账号，旧访客凭证失效。
+      </p>
+      <p>
+        已发布的星级、昵称、短评、滑雪经验及相关日期和标签会公开显示。请勿填写私密信息。你可以通过「我的内容」管理投稿。删除的投稿不再公开，底层可能保留历史记录用于处理冲突、举报和恢复。举报与审核记录不公开。
+      </p>
+      <h2>存储与安全</h2>
+      <p>
+        静态网页由 GitHub Pages 托管。图鉴使用 Supabase
+        的数据库和函数处理身份、收藏、投稿与防滥用请求，数据库位于德国法兰克福。托管服务会处理提供服务所需的网络信息。应用使用短时限流记录和汇总使用次数，数据库备份加密保存。登录会话保存在本机浏览器，最长
+        7 天，服务端仅保存会话摘要。
+      </p>
+      <h2>退出与删除</h2>
+      <p>
+        在「账号」中退出会清除此浏览器的登录会话。共用设备请退出后再离开，并留意游客收藏仍在本机。未绑定的访客如果清除浏览器数据，可能失去编辑权。
+      </p>
+      <p>
+        可在
+        <a href="https://myaccount.google.com/connections" rel="noreferrer"
+          >Google 账号连接设置</a
+        >中撤销授权。若要申请删除图鉴账号及关联数据、导出数据或咨询隐私问题，请联系
+        Google
+        登录同意页所列的应用支持邮箱。请勿发送验证码、访客凭证或密码。撤销
+        Google 授权与删除图鉴数据是两个独立操作。
+      </p>
+      <p><a href="./">返回雪场图鉴</a></p>
+    </main>
+  </body>
+</html>
